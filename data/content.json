@@ -1,0 +1,53 @@
+{
+  "features": [
+    { "icon": "fas fa-bolt", "title": "Instant Withdrawals", "desc": "Get your winnings within 30 minutes. No delays, no excuses.", "bgColor": "rgba(245,158,11,0.1)", "iconColor": "#f59e0b" },
+    { "icon": "fas fa-shield-halved", "title": "100% Secure", "desc": "Advanced encryption protects every transaction and your data.", "bgColor": "rgba(16,185,129,0.1)", "iconColor": "#10b981" },
+    { "icon": "fas fa-headset", "title": "24/7 Support", "desc": "Expert assistance available round the clock via WhatsApp & phone.", "bgColor": "rgba(59,130,246,0.1)", "iconColor": "#3b82f6" },
+    { "icon": "fas fa-percent", "title": "No Hidden Charges", "desc": "Zero GST on deposits. Transparent pricing with no rolling requirements.", "bgColor": "rgba(139,92,246,0.1)", "iconColor": "#8b5cf6" }
+  ],
+  "sports": [
+    { "icon": "fas fa-cricket-bat-ball", "title": "Cricket", "desc": "IPL, ICC World Cup, T20 leagues, Tests & ODIs with live in-play betting.", "bgColor": "rgba(245,158,11,0.1)", "iconColor": "#f59e0b", "image": "images/Cricket.png" },
+    { "icon": "fas fa-futbol", "title": "Football", "desc": "Premier League, Champions League, ISL, La Liga & global tournaments.", "bgColor": "rgba(16,185,129,0.1)", "iconColor": "#10b981", "image": "images/Football.png" },
+    { "icon": "fas fa-table-tennis-paddle-ball", "title": "Tennis", "desc": "Grand Slams, ATP & WTA events with real-time odds and markets.", "bgColor": "rgba(59,130,246,0.1)", "iconColor": "#3b82f6", "image": "images/Tennis.png" },
+    { "icon": "fas fa-basketball", "title": "Basketball", "desc": "NBA, EuroLeague & international games with competitive odds.", "bgColor": "rgba(239,68,68,0.1)", "iconColor": "#ef4444", "image": "images/Basketball.png" },
+    { "icon": "fas fa-horse", "title": "Horse Racing", "desc": "Live global and Indian race betting with instant settlement.", "bgColor": "rgba(139,92,246,0.1)", "iconColor": "#8b5cf6", "image": "images/Horse%20Racing.png" },
+    { "icon": "fas fa-people-group", "title": "Kabaddi", "desc": "PKL matches, World Cup & national leagues with special markets.", "bgColor": "rgba(6,182,212,0.1)", "iconColor": "#06b6d4", "image": "images/Kabaddi.png" }
+  ],
+  "casino": [
+    { "icon": "fas fa-dice", "title": "Roulette", "bgColor": "rgba(239,68,68,0.1)", "iconColor": "#ef4444", "badge": "Popular", "badgeColor": "#ef4444", "image": "images/Roulette.png" },
+    { "icon": "fas fa-clone", "title": "Blackjack", "bgColor": "rgba(16,185,129,0.1)", "iconColor": "#10b981", "badge": null, "badgeColor": null, "image": "images/Blackjack.png" },
+    { "icon": "fas fa-gem", "title": "Baccarat", "bgColor": "rgba(139,92,246,0.1)", "iconColor": "#8b5cf6", "badge": null, "badgeColor": null, "image": "images/Baccarat.png" },
+    { "icon": "fas fa-circle-dot", "title": "Slots", "bgColor": "rgba(245,158,11,0.1)", "iconColor": "#f59e0b", "badge": "Hot", "badgeColor": "#f59e0b", "image": "images/Slots.png" },
+    { "icon": "fas fa-layer-group", "title": "Teen Patti", "bgColor": "rgba(6,182,212,0.1)", "iconColor": "#06b6d4", "badge": null, "badgeColor": null, "image": "images/Teen%20Patti.png" },
+    { "icon": "fas fa-chess", "title": "Poker", "bgColor": "rgba(59,130,246,0.1)", "iconColor": "#3b82f6", "badge": "New", "badgeColor": "#3b82f6", "image": "images/Poker.png" },
+    { "icon": "fas fa-plane-departure", "title": "Aviator", "bgColor": "rgba(239,68,68,0.1)", "iconColor": "#ef4444", "badge": "Trending", "badgeColor": "#ef4444", "image": "images/Aviator.png" },
+    { "icon": "fas fa-video", "title": "Live Dealers", "bgColor": "rgba(16,185,129,0.1)", "iconColor": "#10b981", "badge": "Live", "badgeColor": "#10b981", "image": "images/Live%20Dealers.png" }
+  ],
+  "promotions": [
+    { "icon": "fas fa-gift", "title": "Welcome Bonus", "desc": "Get a 5% joining bonus on your first registration. Start your journey with extra balance to explore all games.", "tag": "New Users", "color": "#f59e0b", "bgColor": "rgba(245,158,11,0.1)", "image": "images/Welcome%20Bonus.png" },
+    { "icon": "fas fa-money-bill-trend-up", "title": "3% on Every Deposit", "desc": "Earn 3% bonus on every deposit you make. The more you play, the more you earn in rewards.", "tag": "All Users", "color": "#10b981", "bgColor": "rgba(16,185,129,0.1)", "image": "images/Deposit%20Bonus.png" },
+    { "icon": "fas fa-users", "title": "Refer & Earn ₹300", "desc": "Invite your friends and earn ₹300 for every successful referral. Unlimited referrals, unlimited earnings.", "tag": "Referral", "color": "#3b82f6", "bgColor": "rgba(59,130,246,0.1)", "image": "images/Refer%20%26%20Earn.png" },
+    { "icon": "fas fa-trophy", "title": "IPL 2026 Special", "desc": "Exclusive IPL betting markets with enhanced odds, cashback offers, and daily contest entries.", "tag": "Limited Time", "color": "#ef4444", "bgColor": "rgba(239,68,68,0.1)", "image": "images/IPL%20Special.png" },
+    { "icon": "fas fa-coins", "title": "Weekly Cashback", "desc": "Get weekly cashback on your total betting volume. Active players earn more with our loyalty program.", "tag": "Weekly", "color": "#8b5cf6", "bgColor": "rgba(139,92,246,0.1)", "image": "images/Weekly%20Cashback.png" },
+    { "icon": "fas fa-crown", "title": "VIP Program", "desc": "Join our exclusive VIP club for priority support, higher limits, personal account manager, and premium bonuses.", "tag": "Premium", "color": "#06b6d4", "bgColor": "rgba(6,182,212,0.1)", "image": "images/VIP%20Program.png" }
+  ],
+  "testimonials": [
+    { "text": "BetElite is hands down the best platform I've used. Withdrawals are lightning fast — I got my money in just 20 minutes! The customer support is incredibly responsive too.", "name": "Rohit M.", "location": "Mumbai", "initials": "RM", "avatarBg": "linear-gradient(135deg, #f59e0b, #f97316)" },
+    { "text": "I've been betting on cricket for years, and no other platform comes close to BetElite. The odds are great, the interface is smooth, and the bonuses keep coming. Highly recommended!", "name": "Ayesha K.", "location": "Delhi", "initials": "AK", "avatarBg": "linear-gradient(135deg, #8b5cf6, #6366f1)" },
+    { "text": "What sets BetElite apart is their transparency. No hidden charges, no rolling requirements. Everything is straightforward and honest. Plus, the live casino games are excellent.", "name": "Vikram R.", "location": "Jaipur", "initials": "VR", "avatarBg": "linear-gradient(135deg, #10b981, #059669)" },
+    { "text": "The IPL betting experience on BetElite is unmatched. Live in-play markets, instant deposits, and the 3% bonus on every deposit really adds up. Five stars from me!", "name": "Priya S.", "location": "Bengaluru", "initials": "PS", "avatarBg": "linear-gradient(135deg, #3b82f6, #2563eb)" },
+    { "text": "I switched to BetElite after a friend recommended it, and I haven't looked back. The 24/7 WhatsApp support is a game-changer — they resolve issues within minutes.", "name": "Arjun D.", "location": "Hyderabad", "initials": "AD", "avatarBg": "linear-gradient(135deg, #ef4444, #dc2626)" }
+  ],
+  "faq": [
+    { "question": "How do I register on BetElite?", "answer": "Registration is quick and easy. Simply click the 'Get Your ID' button, fill in your name, WhatsApp number, and email, and our team will contact you within 5 minutes to set up your account." },
+    { "question": "What sports can I bet on?", "answer": "BetElite offers betting on cricket (IPL, T20, ODI, Tests), football (Premier League, Champions League, ISL), tennis (Grand Slams, ATP), basketball (NBA), horse racing, kabaddi (PKL), and more." },
+    { "question": "How fast are withdrawals?", "answer": "Withdrawals are processed within 30 minutes, 24 hours a day, 7 days a week. We support direct bank transfers, UPI, and other popular payment methods." },
+    { "question": "What payment methods are accepted?", "answer": "We accept UPI (GPay, PhonePe, Paytm, BharatPe), net banking, IMPS, NEFT, RTGS, and all major debit/credit cards. Deposits are credited instantly." },
+    { "question": "Is BetElite safe and trustworthy?", "answer": "Yes. BetElite uses advanced SSL encryption to protect all transactions and user data. We have over 1,50,000 active users and a 4.8-star rating, making us one of India's most trusted betting platforms." },
+    { "question": "Are there any hidden charges or GST?", "answer": "No. BetElite does not charge any hidden fees, GST, or rolling requirements on deposits or withdrawals. What you deposit is what you play with." },
+    { "question": "What bonuses does BetElite offer?", "answer": "We offer a 5% joining bonus on first registration, 3% on every deposit, ₹300 referral bonus, weekly cashback, IPL specials, and a VIP program with exclusive perks." },
+    { "question": "Can I use BetElite on my mobile phone?", "answer": "Absolutely! BetElite is fully optimized for mobile devices. You can access all features, place bets, and manage your account directly from your mobile browser." },
+    { "question": "What if I need help?", "answer": "Our customer support team is available 24/7 via WhatsApp, Telegram, phone, and email. Most queries are resolved within minutes." },
+    { "question": "Is there an age requirement?", "answer": "Yes, users must be 18 years of age or older to register and use BetElite. We promote responsible gambling and encourage users to play within their means." }
+  ]
+}
